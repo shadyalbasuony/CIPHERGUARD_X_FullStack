@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+cipherguard.db
+keys/*
+!keys/.gitkeep
+storage/*
+!storage/.gitkeep

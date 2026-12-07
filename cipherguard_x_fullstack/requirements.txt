@@ -1,0 +1,10 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+sqlalchemy==2.0.40
+cryptography==44.0.2
+pwdlib[argon2]==0.2.1
+PyJWT==2.10.1
+python-multipart==0.0.20
+pydantic==2.11.3
+email-validator==2.2.0
+python-dotenv==1.1.0
